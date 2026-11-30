@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
+  // Sur GitHub Pages l'appli est servie sous /<nom-du-depot>/
+  base: process.env.BASE_PATH || '/',
   plugins: [
     react(),
     VitePWA({
@@ -13,7 +15,6 @@ export default defineConfig({
         short_name: 'Mes Repas',
         description: 'Planifie tes repas de la semaine et génère ta liste de courses.',
         lang: 'fr',
-        start_url: '/',
         display: 'standalone',
         orientation: 'portrait',
         background_color: '#f6f7f4',

@@ -9,6 +9,8 @@ npm install
 npm run dev        # http://localhost:5173 (et l'adresse réseau affichée, pour le téléphone)
 ```
 
+Hébergement : un push sur `main` déploie automatiquement sur GitHub Pages (`.github/workflows/deploy.yml`).
+
 Version de production (avec service worker / mode hors ligne) :
 
 ```bash
